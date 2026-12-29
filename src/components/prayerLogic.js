@@ -1,8 +1,12 @@
 import moment from 'moment';
 import axios from 'axios';
 
-export const getTimings = async (city) => {
-    const response = await axios.get(`https://api.aladhan.com/v1/timingsByCity?country=EG&city=${city}`);
+export const getTimings = async ({ latitude, longitude }) => {
+    // method 5: Egyptian General Authority of Survey
+    const response = await axios.get('https://api.aladhan.com/v1/timings', {
+        params: { latitude, longitude, method: 5 },
+        timeout: 10000,
+    });
     return response.data.data.timings;
 };
 
