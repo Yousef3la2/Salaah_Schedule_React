@@ -1,14 +1,12 @@
-import React from 'react';
 import FormControl from '@mui/material/FormControl';
 import InputLabel from '@mui/material/InputLabel';
 import MenuItem from '@mui/material/MenuItem';
 import Select from '@mui/material/Select';
 import governorates from './governorates';
 
-export default function GovernorateSelector({ setSelectedCity }) {
+export default function GovernorateSelector({ selected, onSelect }) {
     const handleCityChange = (event) => {
-        const selectedGovernorate = governorates.find(gov => gov.apiName === event.target.value);
-        if (selectedGovernorate) setSelectedCity(selectedGovernorate.displayName);
+        onSelect(governorates.find(gov => gov.displayName === event.target.value));
     };
 
     return (
@@ -19,10 +17,11 @@ export default function GovernorateSelector({ setSelectedCity }) {
             <Select
                 labelId="governorate-select-label"
                 id="governorate-select"
+                value={selected.displayName}
                 onChange={handleCityChange}
             >
                 {governorates.map((gov) => (
-                    <MenuItem key={gov.apiName} value={gov.apiName}>
+                    <MenuItem key={gov.displayName} value={gov.displayName}>
                         {gov.displayName}
                     </MenuItem>
                 ))}
