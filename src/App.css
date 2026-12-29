@@ -109,6 +109,27 @@ header h2, header h1 {
   color: #ccc;
 }
 
+/* Keep the five times in one row, with digits that shrink to fit their card */
+@media (min-width: 769px) {
+    .salaah-container {
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0.5em;
+      padding: 0;
+    }
+
+    .salaah-card {
+      padding: 0;
+    }
+
+    .salaah-card .MuiPaper-root {
+      width: 100%;
+    }
+
+    .salaah-card .MuiTypography-h1 {
+      font-size: min(5.4vw, 6rem);
+    }
+}
+
 @media (max-width: 768px) {
     header {
       padding: 0.5em;
