@@ -32,7 +32,7 @@ A container that maps through the prayer timings and generates cards for each pr
 A dropdown selector for users to pick their governorate.  
 
 ### **5. `governorates.jsx`**  
-A data file containing a list of governorates in Egypt with their Arabic names and API references.  
+A data file containing a list of governorates in Egypt with their Arabic names and the coordinates of each capital.  
 
 ---
 
@@ -48,5 +48,18 @@ A data file containing a list of governorates in Egypt with their Arabic names a
 
 ## 🌐 **Live Demo**  
 
-Visit the live version of SalahTime at: [SalahTime Demo](https://salahtime-eg.netlify.app/)  
+**[yousef3la2.github.io/Salaah_Schedule_React](https://yousef3la2.github.io/Salaah_Schedule_React/)**
+
+![Prayer times for Cairo with a countdown to the next prayer](docs/screenshot.jpg)
+
+---
+
+## 💻 **Run It Locally**  
+
+```bash
+npm install
+npm run dev
+```
+
+Prayer times come from the free [Aladhan API](https://aladhan.com/prayer-times-api), using the Egyptian General Authority of Survey method.
 

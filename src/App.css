@@ -110,8 +110,45 @@ header h2, header h1 {
 }
 
 @media (max-width: 768px) {
-    .header {
+    header {
+      padding: 0.5em;
+    }
+
+    header h1 {
+      font-size: 1.8em;
+    }
+
+    header h2 {
       font-size: 1em;
+    }
+
+    .salaah-container {
+      gap: 0.5em;
+      padding: 0;
+    }
+
+    /* Short cards, so the five times and the governorate list fit on a phone */
+    .salaah-card .MuiPaper-root {
+      width: 100%;
+    }
+
+    .salaah-card .MuiCardMedia-root {
+      display: none;
+    }
+
+    .salaah-card .MuiCardContent-root {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.5em 1em !important; /* MUI adds more below the last item */
+    }
+
+    .salaah-card .MuiTypography-root {
+      margin: 0;
+    }
+
+    .salaah-card .MuiTypography-h1 {
+      font-size: 2.2rem;
     }
 
     .salaah-container {
@@ -119,7 +156,7 @@ header h2, header h1 {
     }
 
     .salaah-card {
-      padding: 1em;
+      padding: 0;
     }
 }
 
